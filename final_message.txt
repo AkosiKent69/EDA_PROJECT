@@ -1,0 +1,17 @@
+The `eda-ph-fertility-trends/output/insights_and_report.md` file has been created. 
+
+This document serves as the backbone for your team's final deliverables. 
+
+**How to use this:**
+1.  **For the Presentation:** Use the "Insight Statements" as your talking points.
+2.  **For the Narrative Report:** Expand on the "Academic Paper Sections" draft. Fill in the bracketed placeholders `[Insert Year...]` with the exact numbers you found in Phase 3.
+3.  **For the Poster:** Give the "Poster Design Guidelines" to the team member responsible for design (using Canva or PowerPoint).
+
+**Project Complete!**
+We have successfully:
+1.  Set up the repository and environment.
+2.  Cleaned and processed the GBD dataset.
+3.  Visualized trends, compared demographics, and analyzed rates of change.
+4.  Synthesized findings into a structured report.
+
+Good luck with your final presentation! Do you need any further assistance with this project?

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+!data/IHME-GBD_2023_DATA-17d10fda-1.csv
+output/processed/*.csv
+output/figures/*.png
